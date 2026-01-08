@@ -1,0 +1,12 @@
+<svg width="256" height="64" viewBox="0 0 256 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="256" height="64" rx="16" fill="#0C1220"/>
+  <g transform="translate(16, 16)">
+    <path d="M16 0C7.163 0 0 7.163 0 16C0 24.837 7.163 32 16 32C24.837 32 32 24.837 32 16C32 7.163 24.837 0 16 0Z" fill="#5EEAD4"/>
+    <path d="M15.9998 7L22.2678 20.2159H9.73169L15.9998 7Z" fill="#06201B"/>
+  </g>
+  <text x="64" y="40" fill="#E8EEF6" font-family="system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="0.2">
+    Launchpad
+  </text>
+</svg>
+
+
